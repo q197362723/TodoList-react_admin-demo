@@ -1,7 +1,10 @@
-const App = () => {
+import { Outlet } from 'react-router-dom';
+import type { FC } from 'react';
+const App: FC = () => {
   return (
-    <div>
-      <h1>Hello React</h1>
+    <div className="app-container">
+      <Outlet />
+      <div>this is app</div>
     </div>
   );
 };
